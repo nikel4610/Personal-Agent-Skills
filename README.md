@@ -2,7 +2,7 @@
 
 Codex로 작은 도구를 기획하다가 설계 검토를 요청했다. 설계 의견은 받았지만 실행 기록을 보니 개발 스킬은 구현을 요청한 뒤에야 읽었다. **기획에서 설계 검토로 넘어가는 조건을 기획 스킬에 추가하고, 새 대화에서 어떤 지침을 언제 읽었는지 확인했다.**
 
-[변경 전후 실행 기록 비교](examples/source-review.md) · [기획 스킬](skills/cortex-planning/SKILL.md) · [설계 검토 기준](skills/cortex-engineering/references/design.md) · [Python 검증 코드](scripts/manage.py) · [테스트](tests)
+[스킬 전환 문제와 개선 과정](examples/source-review.md) · [기획 스킬](skills/cortex-planning/SKILL.md) · [설계 검토 기준](skills/cortex-engineering/references/design.md) · [Python 검증 코드](scripts/manage.py) · [테스트](tests)
 
 ## 작업 단계에 맞는 지침을 읽었는지 확인하는 방법
 
