@@ -1,0 +1,6 @@
+staging/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.jsonl
